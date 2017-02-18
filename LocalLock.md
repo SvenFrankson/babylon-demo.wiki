@@ -1,6 +1,6 @@
 # Concept
 
-As it would be dirty to use colliders to determine wether or not an element has enough free space to be included in the scene, the LocalLock concept is used.
+As it would be clumsy to use colliders to determine wether or not an element has enough free space to be included in the scene (it would need to instantiate/dispose colliders) , the LocalLock concept is used.
 
 Upon construction, an array of array of number (Array<Array<number>>) is added as _locallocks private property on a GameObject. The values of _locallocks are taken from the LocalLocks class which hardcodes the values for all references.
 
